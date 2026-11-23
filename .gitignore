@@ -1,31 +1,5 @@
-# Virtual environments and stubs
 venv/
-gengir/
-
-# Compiled Python files
 __pycache__/
-*.pyc
-*.pyo
-
-# Build sources
-/fabric-cli
-gray/
-/vendors
-
-# VSCode settings
-.vscode/*
-
-# Zenith config
-config/config.json
-config/config.json.tmp
-config/config.json.broken-*
-styles/colors.css
-
-# data
-/data
-
-# Agent / tooling
-graphify-out/
-.opencode/
-AGENTS.md
-CLAUDE.md
+*.py[co]
+.ruff_cache/
+.vscode/
